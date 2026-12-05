@@ -19,33 +19,33 @@ default = "Niri"
 default = "xx"
 
 [appearance]
-theme_mode = "dark"
-scheme = "Catppuccin"
+theme_mode          = "dark"
+scheme              = "Catppuccin"
 corner_radius_scale = 1.0
-font_family = "Maple Mono NF CN"
+font_family         = "Maple Mono NF CN"
 
 [appearance.palette]
-error = "#F38BA8"
-hover = "#94E2D5"
-on_error = "#11111B"
-on_hover = "#11111B"
-on_primary = "#11111B"
-on_secondary = "#11111B"
-on_surface = "#CDD6F4"
+error              = "#F38BA8"
+hover              = "#94E2D5"
+on_error           = "#11111B"
+on_hover           = "#11111B"
+on_primary         = "#11111B"
+on_secondary       = "#11111B"
+on_surface         = "#CDD6F4"
 on_surface_variant = "#A3B4EB"
-on_tertiary = "#11111B"
-outline = "#4C4F69"
-primary = "#CBA6F7"
-secondary = "#FAB387"
-shadow = "#11111B"
-surface = "#1E1E2E"
-surface_variant = "#313244"
-tertiary = "#94E2D5"
+on_tertiary        = "#11111B"
+outline            = "#4C4F69"
+primary            = "#CBA6F7"
+secondary          = "#FAB387"
+shadow             = "#11111B"
+surface            = "#1E1E2E"
+surface_variant    = "#313244"
+tertiary           = "#94E2D5"
 
-[appearance.wallpapers.eDP-1]
-path = "/etc/greetd/background.jpg"
-fill_mode = "crop"
+# [appearance.wallpapers.eDP-1]
+# path = "/etc/greetd/background.jpg"
+# fill_mode = "crop"
 
 [cursor]
 theme = "catppuccin-mocha-mauve-cursors"
-size = 24
+size  = 24
