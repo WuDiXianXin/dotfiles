@@ -1,68 +1,71 @@
 config_version = 20
 
-[bar.default]
-background_opacity = 0.0
-capsule = true
-capsule_foreground = "primary"
-compositor_blur = false
-end = [ "media", "tray", "group:g3", "group:g4", "session" ]
-shadow = false
-start = [ "workspaces", "group:g5", "group:g1", "group:g2" ]
+[bar]
+order = [ "no-gpu" ]
 
-    [[bar.default.capsule_group]]
-    accordion = false
-    accordion_direction = "end"
-    border_width = 1.0
-    enabled = true
-    fill = "surface_container"
-    id = "g2"
-    members = [ "network_tx", "network_rx" ]
-    opacity = 1.0
-    padding = 6.0
+    [bar.no-gpu]
+    background_opacity = 0.0
+    capsule = true
+    capsule_foreground = "primary"
+    compositor_blur = false
+    end = [ "media", "tray", "group:g3", "group:g4", "session" ]
+    shadow = false
+    start = [ "workspaces", "group:g5", "group:g1", "group:g2" ]
 
-    [[bar.default.capsule_group]]
-    accordion = false
-    accordion_direction = "end"
-    border_width = 1.0
-    enabled = true
-    fill = "surface_container"
-    id = "g1"
-    members = [ "cpu", "temp", "ram", "sysmon" ]
-    opacity = 1.0
-    padding = 6.0
+        [[bar.no-gpu.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border_width = 1.0
+        enabled = true
+        fill = "surface_container"
+        id = "g2"
+        members = [ "network_tx", "network_rx" ]
+        opacity = 1.0
+        padding = 6.0
 
-    [[bar.default.capsule_group]]
-    accordion = false
-    accordion_direction = "end"
-    border_width = 1.0
-    enabled = true
-    fill = "surface_container"
-    id = "g3"
-    members = [ "notifications", "wallpaper", "clipboard" ]
-    opacity = 1.0
-    padding = 6.0
+        [[bar.no-gpu.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border_width = 1.0
+        enabled = true
+        fill = "surface_container"
+        id = "g1"
+        members = [ "cpu", "temp", "ram", "sysmon" ]
+        opacity = 1.0
+        padding = 6.0
 
-    [[bar.default.capsule_group]]
-    accordion = false
-    accordion_direction = "end"
-    border_width = 1.0
-    enabled = true
-    fill = "surface_container"
-    id = "g4"
-    members = [ "volume", "bluetooth", "brightness" ]
-    opacity = 1.0
-    padding = 6.0
+        [[bar.no-gpu.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border_width = 1.0
+        enabled = true
+        fill = "surface_container"
+        id = "g3"
+        members = [ "notifications", "wallpaper", "clipboard" ]
+        opacity = 1.0
+        padding = 6.0
 
-    [[bar.default.capsule_group]]
-    accordion = false
-    accordion_direction = "end"
-    border_width = 1.0
-    enabled = true
-    fill = "surface_container"
-    id = "g5"
-    members = [ "battery", "power_profile" ]
-    opacity = 1.0
-    padding = 6.0
+        [[bar.no-gpu.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border_width = 1.0
+        enabled = true
+        fill = "surface_container"
+        id = "g4"
+        members = [ "volume", "bluetooth", "brightness" ]
+        opacity = 1.0
+        padding = 6.0
+
+        [[bar.no-gpu.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border_width = 1.0
+        enabled = true
+        fill = "surface_container"
+        id = "g5"
+        members = [ "battery", "power_profile" ]
+        opacity = 1.0
+        padding = 6.0
 
 [control_center]
 hidden_tabs = [ "weather" ]
@@ -82,7 +85,6 @@ widget_order = []
     [desktop_widgets.widget]
 
 [dock]
-background_opacity = 0.29999999329447746
 enabled = true
 launcher_icon = "zoom-scan"
 launcher_position = "start"
@@ -194,7 +196,6 @@ clipboard_image_action_command = "satty -f -"
 font_family = "Maple Mono NF CN"
 lang = "zh-Hans"
 popup_shadows = false
-settings_window_translucent = true
 
     [shell.launcher]
     auto_paste = "off"
@@ -207,7 +208,6 @@ settings_window_translucent = true
     polkit_position = "auto"
     session_placement = "floating"
     shadow = false
-    transparency_mode = "glass"
     wallpaper_placement = "floating"
 
     [shell.screenshot]
@@ -219,9 +219,6 @@ settings_window_translucent = true
 
     [shell.session]
     show_shortcuts = false
-
-    [shell.shadow]
-    alpha = 0.0
 
     [shell.window_switcher]
     style = "compact"
@@ -254,7 +251,7 @@ transition = [ "disc", "honeycomb", "stripes" ]
     path = "/home/xx/Pictures/wallpapers/Anime-Girl-Night-Sky.jpg"
 
     [wallpaper.monitors.eDP-2]
-    path = "/home/xx/Pictures/wallpapers/妄想天使-三小只-2.png"
+    path = "/home/xx/Pictures/wallpapers/Anime-Girl-Night-Sky.jpg"
 
 [weather]
 enabled = false

@@ -24,5 +24,10 @@ layout {
     }
 
     // 预留全屏边框距离
-    struts {}
+    struts {
+        // top 40
+        bottom 20
+        left 20
+        right 20
+    }
 }

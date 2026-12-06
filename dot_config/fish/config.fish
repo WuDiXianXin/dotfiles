@@ -25,10 +25,13 @@ if status is-interactive
 
     # ========== 路径管理 ==========
     # 把用户级可执行目录加入 PATH
-    fish_add_path ~/.local/bin/woys ~/.local/bin/berrycode ~/.cargo/bin
+    fish_add_path ~/.npm-global/bin ~/.local/bin/woys ~/.local/bin/berrycode ~/.cargo/bin
 
     # taplo fmt toml
     set -gx TAPLO_CONFIG "$HOME/.config/.taplo.toml"
+
+    # 让 lazyvim 的 snacks.nvim 识别
+    set -Ux SNACKS_KITTY true
 
     # pyenv 相关（如使用请取消注释）
     # set -gx WASM_OPT /usr/bin/wasm-opt

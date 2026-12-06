@@ -42,7 +42,7 @@ binds {
 
 	// === Application Launchers ===
     // 打开软件
-    Mod+Return                                 repeat=false { spawn "foot"; }
+    Mod+Return                                 repeat=false { spawn "elyterminal"; }
     Mod+B                                      repeat=false { spawn "firefox"; }
     Mod+E                                      repeat=false { spawn "nautilus"; }
 
