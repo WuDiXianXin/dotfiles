@@ -41,7 +41,7 @@ order = [ "no-gpu" ]
         enabled = true
         fill = "surface_container"
         id = "g3"
-        members = [ "notifications", "wallpaper", "clipboard" ]
+        members = [ "notifications", "wallpaper_2", "clipboard" ]
         opacity = 1.0
         padding = 6.0
 
@@ -190,6 +190,15 @@ position = "top_left"
 [osd]
 background_opacity = 0.29999999329447746
 
+[plugin_settings."nomadcxx/gslapper"]
+picker_layer = "top"
+picker_open_near_click = true
+picker_placement = "floating"
+picker_position = "top_center"
+
+[plugins]
+enabled = [ "nomadcxx/gslapper" ]
+
 [shell]
 avatar_path = "/home/xx/Pictures/Image_1788934343277_480.jpg"
 clipboard_image_action_command = "satty -f -"
@@ -232,23 +241,25 @@ net_tx_critical_threshold = 100.0
 [theme]
 builtin = "Catppuccin"
 mode = "dark"
+source = "builtin"
 wallpaper_scheme = "m3-tonal-spot"
 
     [theme.templates]
-    builtin_ids = [ "btop", "cava", "foot", "gtk3", "gtk4", "kcolorscheme", "niri", "qt", "starship" ]
+    builtin_ids = [ "cava", "foot", "gtk3", "gtk4", "kcolorscheme", "niri", "qt" ]
 
 [wallpaper]
 directory = "~/Pictures/wallpapers"
+enabled = false
 transition = [ "disc", "honeycomb", "stripes" ]
 
     [wallpaper.default]
     path = "/home/xx/Pictures/wallpapers/Anime-Girl-Night-Sky.jpg"
 
     [wallpaper.last]
-    path = "/home/xx/Pictures/wallpapers/Anime-Girl-Night-Sky.jpg"
+    path = "/home/xx/.local/state/noctalia/plugins/data/nomadcxx/gslapper/thumb-e54c8385.jpg"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/xx/Pictures/wallpapers/Anime-Girl-Night-Sky.jpg"
+    path = "/home/xx/.local/state/noctalia/plugins/data/nomadcxx/gslapper/thumb-e54c8385.jpg"
 
     [wallpaper.monitors.eDP-2]
     path = "/home/xx/Pictures/wallpapers/Anime-Girl-Night-Sky.jpg"
@@ -261,6 +272,7 @@ refresh_minutes = 60
 format = "{:%x %A %H:%M}"
 
 [widget.cpu]
+stat = "cpu_temp"
 visualization = "none"
 
 [widget.network_rx]
@@ -278,4 +290,8 @@ stat = "swap_pct"
 visualization = "none"
 
 [widget.temp]
+stat = "gpu_temp"
 visualization = "none"
+
+[widget.wallpaper_2]
+type = "nomadcxx/gslapper:wallpaper"
