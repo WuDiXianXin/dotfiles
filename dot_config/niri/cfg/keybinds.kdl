@@ -50,9 +50,9 @@ binds {
     // 应用搜索器
     Mod+Space                                  repeat=false { spawn "noctalia" "msg" "panel-toggle" "launcher"; }
     // 壁纸
-    Mod+Shift+Return                           repeat=false { spawn "noctalia" "msg" "panel-toggle" "wallpaper"; }
+    // Mod+Shift+Return                        repeat=false { spawn "noctalia" "msg" "panel-toggle" "wallpaper"; }
     // gslapper 视频壁纸
-    Mod+Shift+Ctrl+Return                      repeat=false { spawn "noctalia" "msg" "panel-toggle" "nomadcxx/gslapper:picker"; }
+    Mod+Shift+Return                           repeat=false { spawn "noctalia" "msg" "panel-toggle" "nomadcxx/gslapper:picker"; }
     // 控制中心
     Mod+S                                      repeat=false { spawn "noctalia" "msg" "panel-toggle" "control-center"; }
     // 设置
