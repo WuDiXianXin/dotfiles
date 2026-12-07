@@ -32,11 +32,14 @@ width_text = "24"
 sort = "updated_at_desc"
 
 [screenshot]
-last_region = "618,122,644,743"
+last_region = "0,0,1919,1077"
 
 [security_migrations]
 calendar_credentials_v1 = true
 
 [theme_templates]
-applied_builtin_ids = "btop cava foot gtk3 gtk4 kcolorscheme niri qt starship"
+applied_builtin_ids = "cava foot gtk3 gtk4 kcolorscheme niri qt"
 applied_community_ids = ""
+
+[wallpaper_panel]
+flatten = false
