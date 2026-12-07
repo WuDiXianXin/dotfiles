@@ -249,20 +249,19 @@ wallpaper_scheme = "m3-tonal-spot"
 
 [wallpaper]
 directory = "~/Pictures/wallpapers"
-enabled = false
 transition = [ "disc", "honeycomb", "stripes" ]
 
     [wallpaper.default]
     path = "/home/xx/Pictures/wallpapers/Anime-Girl-Night-Sky.jpg"
 
     [wallpaper.last]
-    path = "/home/xx/.local/state/noctalia/plugins/data/nomadcxx/gslapper/thumb-e54c8385.jpg"
+    path = "/home/xx/.local/state/noctalia/plugins/data/nomadcxx/gslapper/thumb-211c85d0.jpg"
 
     [wallpaper.monitors.eDP-1]
     path = "/home/xx/.local/state/noctalia/plugins/data/nomadcxx/gslapper/thumb-e54c8385.jpg"
 
     [wallpaper.monitors.eDP-2]
-    path = "/home/xx/Pictures/wallpapers/Anime-Girl-Night-Sky.jpg"
+    path = "/home/xx/.local/state/noctalia/plugins/data/nomadcxx/gslapper/thumb-211c85d0.jpg"
 
 [weather]
 enabled = false
