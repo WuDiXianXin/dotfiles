@@ -28,19 +28,18 @@ binds {
         // }
     // }
 
-    
     // === System & Overview ===
-	// 打开/关闭工作区总览界面
-	Mod+O                                      repeat=false { toggle-overview; }
+    // 打开/关闭工作区总览界面
+    Mod+O                                      repeat=false { toggle-overview; }
     // 退出 Niri
     Mod+Shift+E                                repeat=false { quit; }
     // 关闭显示屏
     Mod+Shift+P                                repeat=false { power-off-monitors; }
-	// 禁用/启用所有快捷键（避免游戏误触）
-	Mod+Escape          repeat=false allow-inhibiting=false { toggle-keyboard-shortcuts-inhibit; }
+    // 禁用/启用所有快捷键（避免游戏误触）
+    Mod+Escape          repeat=false allow-inhibiting=false { toggle-keyboard-shortcuts-inhibit; }
 
 
-	// === Application Launchers ===
+    // === Application Launchers ===
     // 打开软件
     Mod+Return                                 repeat=false { spawn "elyterminal"; }
     Mod+B                                      repeat=false { spawn "firefox"; }
@@ -48,10 +47,12 @@ binds {
 
 
     // === Noctalia ===
-	// 应用搜索器
+    // 应用搜索器
     Mod+Space                                  repeat=false { spawn "noctalia" "msg" "panel-toggle" "launcher"; }
     // 壁纸
     Mod+Shift+Return                           repeat=false { spawn "noctalia" "msg" "panel-toggle" "wallpaper"; }
+    // gslapper 视频壁纸
+    Mod+Shift+Ctrl+Return                      repeat=false { spawn "noctalia" "msg" "panel-toggle" "nomadcxx/gslapper:picker"; }
     // 控制中心
     Mod+S                                      repeat=false { spawn "noctalia" "msg" "panel-toggle" "control-center"; }
     // 设置
@@ -63,34 +64,34 @@ binds {
 
 
     // === Media Controls ===
-	// 音量加减 5%
+    // 音量加减 5%
     XF86AudioRaiseVolume             allow-when-locked=true { spawn "noctalia" "msg" "volume-up"; }
     XF86AudioLowerVolume             allow-when-locked=true { spawn "noctalia" "msg" "volume-down"; }
-	// 切换静音
+    // 切换静音
     XF86AudioMute       repeat=false allow-when-locked=true { spawn "noctalia" "msg" "volume-mute"; }
-	// 麦克风静音
+    // 麦克风静音
     XF86AudioMicMute    repeat=false allow-when-locked=true { spawn "noctalia" "msg" "mic-mute"; }
-	// 播放
+    // 播放
     XF86AudioPlay       repeat=false allow-when-locked=true { spawn "noctalia" "msg" "media" "play"; }
-	// 暂停
+    // 暂停
     XF86AudioPause      repeat=false allow-when-locked=true { spawn "noctalia" "msg" "media" "stop"; }
-	// 上一曲
+    // 上一曲
     XF86AudioPrev       repeat=false allow-when-locked=true { spawn "noctalia" "msg" "media" "previous"; }
-	// 下一曲
+    // 下一曲
     XF86AudioNext       repeat=false allow-when-locked=true { spawn "noctalia" "msg" "media" "next"; }
 
 
     // === Brightness Controls ===
-	// 亮度加减 10%
+    // 亮度加减 10%
     XF86MonBrightnessUp              allow-when-locked=true { spawn "noctalia" "msg" "brightness-up"; }
     XF86MonBrightnessDown            allow-when-locked=true { spawn "noctalia" "msg" "brightness-down"; }
 
 
-	// === Window Management && Layout Controls ===
-	// 关闭当前窗口
+    // === Window Management && Layout Controls ===
+    // 关闭当前窗口
     Mod+Q                                      repeat=false { close-window; }
 
-	// 切换列标签显示
+    // 切换列标签显示
     Mod+W                                      repeat=false { toggle-column-tabbed-display; }
 
     // 让当前窗口在“平铺”和“浮动”两种状态之间切换
@@ -98,29 +99,29 @@ binds {
     // 在浮动窗口层和平铺窗口层之间切换键盘焦点
     Mod+Shift+V                                repeat=false { switch-focus-between-floating-and-tiling; }
 
-	// 切换列宽度预设
-	Mod+R                                      repeat=false { switch-preset-column-width; }
-	// 切换窗口高度预设
-	Mod+Shift+R                                repeat=false { switch-preset-window-height; }
-	// 重置窗口高度
-	Mod+Ctrl+R                                 repeat=false { reset-window-height; }
+    // 切换列宽度预设
+    Mod+R                                      repeat=false { switch-preset-column-width; }
+    // 切换窗口高度预设
+    Mod+Shift+R                                repeat=false { switch-preset-window-height; }
+    // 重置窗口高度
+    Mod+Ctrl+R                                 repeat=false { reset-window-height; }
 
-	// 最大化当前列
+    // 最大化当前列
     Mod+F                                      repeat=false { maximize-column; }
-	// 窗口全屏
+    // 窗口全屏
     Mod+Shift+F                                repeat=false { fullscreen-window; }
-	// 扩展当前列到最大宽度
+    // 扩展当前列到最大宽度
     Mod+Ctrl+F                                 repeat=false { expand-column-to-available-width; }
     // 将当前聚焦的窗口最大化到工作区的边缘，也就是让这个窗口铺满整个工作区，覆盖住其他窗口，类似传统窗口管理器的“最大化”操作
     Mod+M                                      repeat=false { maximize-window-to-edges; }
 
-	// 居中当前列
+    // 居中当前列
     Mod+C                                      repeat=false { center-column; }
-	// 居中所有可见列
-	Mod+Ctrl+C                                 repeat=false { center-visible-columns; }
+    // 居中所有可见列
+    Mod+Ctrl+C                                 repeat=false { center-visible-columns; }
 
 
-	// === 窗口 合并 or 拆分 到左右列 ===
+    // === 窗口 合并 or 拆分 到左右列 ===
     // 智能 合并 or 分离
     Mod+BracketLeft                            repeat=false { consume-or-expel-window-left; }
     Mod+BracketRight                           repeat=false { consume-or-expel-window-right; }
@@ -130,14 +131,14 @@ binds {
     Mod+Period                                 repeat=false { expel-window-from-column; }
 
 
-	// === Manual Sizing ===
-	// 列宽-10%
+    // === Manual Sizing ===
+    // 列宽-10%
     Mod+Minus                                  repeat=false { set-column-width "-10%"; }
-	// 列宽+10%
+    // 列宽+10%
     Mod+Equal                                  repeat=false { set-column-width "+10%"; }
-	// 窗口高度-10%
+    // 窗口高度-10%
     Mod+Shift+Minus                            repeat=false { set-window-height "-10%"; }
-	// 窗口高度+10%
+    // 窗口高度+10%
     Mod+Shift+Equal                            repeat=false { set-window-height "+10%"; }
 
 
@@ -169,12 +170,12 @@ binds {
 
 
     // === Workspace Navigation ===
-	// 切换上下工作区
-	Mod+U                                      repeat=false { focus-workspace-down; }
-	Mod+I                                      repeat=false { focus-workspace-up; }
-	// 移动当前列到上下工作区
-	Mod+Ctrl+U                                 repeat=false { move-column-to-workspace-down; }
-	Mod+Ctrl+I                                 repeat=false { move-column-to-workspace-up; }
+    // 切换上下工作区
+    Mod+U                                      repeat=false { focus-workspace-down; }
+    Mod+I                                      repeat=false { focus-workspace-up; }
+    // 移动当前列到上下工作区
+    Mod+Ctrl+U                                 repeat=false { move-column-to-workspace-down; }
+    Mod+Ctrl+I                                 repeat=false { move-column-to-workspace-up; }
 
 
     // === Workspace Switching ===
@@ -200,12 +201,12 @@ binds {
 
 
     // === Screenshots ===
-	// 区域截图
+    // 区域截图
     // Print                                   repeat=false { screenshot; }
     Print                                      repeat=false { spawn "noctalia" "msg" "screenshot-region"; }
-	// 当前显示器全屏截图
+    // 当前显示器全屏截图
     // Ctrl+Print                              repeat=false { screenshot-screen; }
     Ctrl+Print                                 repeat=false { spawn "noctalia" "msg" "screenshot-fullscreen"; }
-	// 窗口截图
+    // 窗口截图
     Alt+Print                                  repeat=false { screenshot-window; }
 }
